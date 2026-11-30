@@ -5,8 +5,8 @@
   </PropertyGroup>	
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
-    <RootNamespace>EdFi.Ods.Extensions.sedm</RootNamespace>
-    <AssemblyName>EdFi.Ods.Extensions.sedm</AssemblyName>
+    <RootNamespace>EdFi.Ods.Extensions.SEDM</RootNamespace>
+    <AssemblyName>EdFi.Ods.Extensions.SEDM</AssemblyName>
     <RestorePackages>true</RestorePackages>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
   </PropertyGroup>
@@ -40,11 +40,11 @@
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
-    <Content Include="EdFi.Ods.Extensions.sedm.nuspec">
+    <Content Include="EdFi.Ods.Extensions.ExtensionName.nuspec">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
     </Content>
-    <Content Include="Marker_EdFi_Ods_Extensions_sedm.cs">
+    <Content Include="Marker_EdFi_Ods_Extensions_ExtensionName.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
     </Content>
